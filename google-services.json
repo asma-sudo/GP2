@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "481560006365",
+    "project_id": "v-well-492412",
+    "storage_bucket": "v-well-492412.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481560006365:android:e65aa556812f6be3029534",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh3GXUKQL2vYFTFf7egdHUay1CjYupjgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481560006365:android:13cc36885988a410029534",
+        "android_client_info": {
+          "package_name": "com.vwell.vr.jobinterview"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh3GXUKQL2vYFTFf7egdHUay1CjYupjgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
